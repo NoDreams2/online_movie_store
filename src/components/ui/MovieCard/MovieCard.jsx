@@ -1,17 +1,32 @@
 import classNames from 'classnames';
 import React from 'react';
+import { useDispatch } from 'react-redux';
 import { Link, useLocation } from 'react-router-dom';
 
+import { addToCart } from '../../../features/cartSlice';
 import RatingBadge from '../../common/RatingBadge';
 
 import './movie-card.scss';
 
 export default function MovieCard({ movie }) {
   const location = useLocation();
+  const dispatch = useDispatch();
   const pathParts = location.pathname.split('/');
   const lastPathParts = pathParts[pathParts.length - 1];
   const isLastSegmentNumber =
     !isNaN(lastPathParts) && lastPathParts.trim() !== '/';
+
+  const handleAddToCart = e => {
+    e.preventDefault();
+    dispatch(
+      addToCart({
+        id: movie.kinopoiskId,
+        name: movie.nameRu || movie.nameEn || movie.nameOriginal,
+        price: 1000,
+        poster: movie.posterUrlPreview,
+      }),
+    );
+  };
 
   return (
     <div
@@ -52,6 +67,12 @@ export default function MovieCard({ movie }) {
             {movie.genres.map(genre => genre.genre).join(', ')}
           </p>
         )}
+        <div className="movie-card__price-row">
+          <span className="movie-card__price">1000 ₽</span>
+          <button className="button button_small" onClick={handleAddToCart}>
+            В корзину
+          </button>
+        </div>
       </div>
     </div>
   );

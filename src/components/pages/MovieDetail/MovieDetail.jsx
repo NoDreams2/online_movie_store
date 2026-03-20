@@ -1,6 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { useDispatch, useSelector } from 'react-redux';
 import { useParams } from 'react-router-dom';
 
+import { addToCart } from '../../../features/cartSlice';
 import {
   useGetAwardsQuery,
   useGetBudgetAndFeesQuery,
@@ -30,6 +32,8 @@ export default function MovieDetail() {
   const sequelsScrollRef = useRef(null);
   const similarsScrollRef = useRef(null);
   const { id } = useParams();
+  const dispatch = useDispatch();
+
   const [isSequelsLeftEdge, setIsSequelsLeftEdge] = useState(true);
   const [isSequelsRightEdge, setIsSequelsRightEdge] = useState(false);
   const [isSimilarsLeftEdge, setIsSimilarsLeftEdge] = useState(true);
@@ -42,6 +46,11 @@ export default function MovieDetail() {
     useState(0);
   const [bloopersCount, setBloopersCount] = useState(3);
 
+  // Для корзины
+  const cartItems = useSelector(state => state.cart.items);
+  const movieInCart = cartItems.find(item => item.id === Number(id));
+  const stock = 10; // фиксированное количество на складе
+
   const responseDataFilm = useGetDataFilmQuery(id);
   const responseSequelsAndPrequels = useGetSequelsAndPrequelsQuery(id);
   const responseStaff = useGetStaffQuery(id);
@@ -49,6 +58,22 @@ export default function MovieDetail() {
   const responseAwards = useGetAwardsQuery(id);
   const responseListSimilarMovies = useGetListSimilarMoviesQuery(id);
   const responseFactsAndBloopers = useGetFactsAndBloopersQuery(id);
+
+  const handleAddToCart = () => {
+    if (responseDataFilm.data) {
+      dispatch(
+        addToCart({
+          id: responseDataFilm.data.kinopoiskId,
+          name:
+            responseDataFilm.data.nameRu ||
+            responseDataFilm.data.nameEn ||
+            responseDataFilm.data.nameOriginal,
+          price: 1000,
+          poster: responseDataFilm.data.posterUrlPreview,
+        }),
+      );
+    }
+  };
 
   useEffect(() => {
     setVisibleFactsWithoutSpoilersCount(3);
@@ -178,6 +203,7 @@ export default function MovieDetail() {
           <img
             className="detail__left-part-poster"
             src={responseDataFilm.data.posterUrlPreview}
+            alt={responseDataFilm.data.nameRu || responseDataFilm.data.nameEn}
           />
           <div className="detail__left-part-buttons">
             <a
@@ -195,7 +221,21 @@ export default function MovieDetail() {
               <button className="button button_small">IMDB</button>
             </a>
           </div>
+
+          {/* Блок цены и корзины для мобильной версии (появится слева на маленьких экранах) */}
+          <div className="detail__buy-block-mobile">
+            <div className="detail__price">1000 ₽</div>
+            <div className="detail__stock">В наличии: {stock} шт.</div>
+            <button
+              className="button detail__cart-button"
+              onClick={handleAddToCart}
+              disabled={movieInCart && movieInCart.quantity >= stock}
+            >
+              {movieInCart ? 'Уже в корзине' : 'В корзину'}
+            </button>
+          </div>
         </div>
+
         <div className="detail__center-part">
           <div className="detail__center-part-main-title">
             <div className="detail__center-part-title-desc">
@@ -231,6 +271,7 @@ export default function MovieDetail() {
             />
           )}
         </div>
+
         <div className="detail__right-part">
           {responseDataFilm.data.ratingKinopoisk ? (
             <FilmRating
@@ -240,9 +281,24 @@ export default function MovieDetail() {
           ) : (
             <span className="detail__right-part-rating-kinopoisk">0</span>
           )}
+
+          {/* Блок цены и корзины для десктопной версии */}
+          <div className="detail__buy-block">
+            <div className="detail__price">1000 ₽</div>
+            <div className="detail__stock">В наличии: {stock} шт.</div>
+            <button
+              className="button detail__cart-button"
+              onClick={handleAddToCart}
+              disabled={movieInCart && movieInCart.quantity >= stock}
+            >
+              {movieInCart ? 'Уже в корзине' : 'В корзину'}
+            </button>
+          </div>
+
           <ActorsList staffData={responseStaff.data} oscarWins={oscarWins} />
         </div>
       </div>
+
       <div className="detail__bottom-part">
         {responseDataFilm.data.description && (
           <p className="detail__bottom-part-description">
@@ -285,18 +341,6 @@ export default function MovieDetail() {
               onLoadMore={loadMoreBloopers}
             />
           )}
-
-        <AlternativeEndings
-          movieTitle={
-            responseDataFilm.data.nameRu ||
-            responseDataFilm.data.nameEn ||
-            responseDataFilm.data.nameOriginal
-          }
-          movieDescription={
-            responseDataFilm.data.description ||
-            responseDataFilm.data.shortDescription
-          }
-        />
       </div>
       <BackToTopButton />
     </div>

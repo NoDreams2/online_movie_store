@@ -1,4 +1,7 @@
+import LocalShippingIcon from '@mui/icons-material/LocalShipping';
+import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 import React, { useCallback, useEffect, useState } from 'react';
+import { useSelector } from 'react-redux';
 import { Link } from 'react-router-dom';
 
 import imgPlug from '../../../assets/images/plug.svg';
@@ -18,6 +21,11 @@ const Icon = ({ iconName, className }) => {
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [isSearchVisible, setIsSearchVisible] = useState(false);
+
+  // Получаем количество товаров в корзине
+  const cartItemsCount = useSelector(state =>
+    state.cart.items.reduce((sum, item) => sum + item.quantity, 0),
+  );
 
   const handleDrawerToggle = useCallback(() => {
     setIsOpen(prevState => !prevState);
@@ -114,22 +122,42 @@ export default function Navbar() {
               </ul>
             </div>
           </nav>
+
           <div className="navbar__logo-search">
             <Link className="logo" to="/" aria-label="logo Filmora">
               Filmora
             </Link>
+
             <Search
               isMobileVisible={isSearchVisible}
               onClose={() => setIsSearchVisible(false)}
             />
-            <div className="navbar__search-theme">
-              <img
-                className="navbar__search-img"
-                src={imgSearch}
-                alt="Поиск"
-                onClick={toggleSearch}
-              />
-              <span></span>
+
+            <div className="navbar__icons">
+              <Link
+                to="/delivery"
+                className="navbar__icon-link"
+                title="Доставка"
+              >
+                <LocalShippingIcon />
+              </Link>
+
+              <Link to="/cart" className="navbar__icon-link" title="Корзина">
+                <ShoppingCartIcon />
+                {cartItemsCount > 0 && (
+                  <span className="navbar__cart-badge">{cartItemsCount}</span>
+                )}
+              </Link>
+
+              <div className="navbar__search-theme">
+                <img
+                  className="navbar__search-img"
+                  src={imgSearch}
+                  alt="Поиск"
+                  onClick={toggleSearch}
+                />
+                <span></span>
+              </div>
             </div>
           </div>
         </div>

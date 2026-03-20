@@ -1,6 +1,8 @@
 import React from 'react';
 
 import { MOVIE_LISTS, TOP_LISTS } from '../../constants';
+import Cart from './Cart/Cart';
+import Delivery from './Delivery/Delivery';
 import MovieDetail from './MovieDetail';
 import Movies from './Movies';
 import MoviesListMain from './MoviesListMain';
@@ -27,5 +29,13 @@ export const routes = [
   {
     path: '/name/:id',
     element: <NameDetail />,
+  },
+  {
+    path: '/cart',
+    element: <Cart />,
+  },
+  {
+    path: '/delivery',
+    element: <Delivery />,
   },
 ];

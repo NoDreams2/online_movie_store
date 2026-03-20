@@ -140,6 +140,50 @@
   cursor: pointer;
 }
 
+/* Новые стили для иконок корзины и доставки */
+.navbar__icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-left: 20px;
+}
+
+.navbar__icon-link {
+  color: #cbd5e1;
+  position: relative;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+
+  &:hover {
+    color: #00a1e7;
+  }
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.navbar__cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #00a1e7;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Медиа-запросы для адаптива */
 @media (max-width: 1420px) {
   .navbar__toolbar {
     height: 80px;
@@ -169,6 +213,22 @@
   .navbar__search-theme {
     width: 168px;
   }
+
+  /* Адаптация иконок */
+  .navbar__icons {
+    gap: 16px;
+  }
+
+  .navbar__icon-link svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .navbar__cart-badge {
+    font-size: 11px;
+    min-width: 16px;
+    height: 16px;
+  }
 }
 
 @media (max-width: 1120px) {
@@ -182,6 +242,15 @@
   }
   .navbar__drawer {
     width: 430px;
+  }
+
+  .navbar__icons {
+    gap: 14px;
+  }
+
+  .navbar__icon-link svg {
+    width: 20px;
+    height: 20px;
   }
 }
 
@@ -221,6 +290,16 @@
   .navbar__search-theme {
     width: 100%;
   }
+
+  .navbar__icons {
+    gap: 12px;
+    margin-left: 10px;
+  }
+
+  .navbar__icon-link svg {
+    width: 22px;
+    height: 22px;
+  }
 }
 
 @media (max-width: 818px) {
@@ -259,6 +338,23 @@
   .navbar__search-img {
     width: 26px;
     height: 26px;
+  }
+
+  .navbar__icons {
+    gap: 10px;
+  }
+
+  .navbar__icon-link svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .navbar__cart-badge {
+    font-size: 10px;
+    min-width: 14px;
+    height: 14px;
+    top: -6px;
+    right: -6px;
   }
 }
 
@@ -310,5 +406,14 @@
   }
   .navbar__divider {
     margin-block: 4px;
+  }
+
+  .navbar__icons {
+    gap: 8px;
+  }
+
+  .navbar__icon-link svg {
+    width: 18px;
+    height: 18px;
   }
 }
