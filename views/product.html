@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filmora - {{name}}</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="logo"><a href="/">Filmora</a></div>
+        <nav>
+          <ul>
+            <li><a href="/">Главная</a></li>
+            <li><a href="/products">Каталог</a></li>
+            <li><a href="/category/films">Фильмы</a></li>
+            <li><a href="/category/serials">Сериалы</a></li>
+            <li><a href="/category/cartoons">Мультфильмы</a></li>
+          </ul>
+        </nav>
+        <div class="cart-link">
+          <a href="/cart">🛒 Корзина</a>
+          <span id="cart-count" class="cart-count">{{cartCount}}</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="product-detail">
+        <div class="product-image">
+          <img src="{{poster}}" alt="{{name}}" />
+        </div>
+        <div class="product-info">
+          <h1>{{name}}</h1>
+          <p class="original-name">{{originalName}}</p>
+          <div class="meta">
+            <span class="year">{{year}}</span>
+            <span class="rating">⭐ {{rating}}</span>
+          </div>
+          <div class="genres">{{genres}}</div>
+          <p class="price">{{price}} ₽</p>
+          <p class="description">{{description}}</p>
+          <button class="add-to-cart-btn" data-id="{{productId}}">
+            Добавить в корзину
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-container">
+        <p>&copy; 2024 Filmora. Все права защищены.</p>
+      </div>
+    </footer>
+
+    <script src="/js/cart.js"></script>
+  </body>
+</html>

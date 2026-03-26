@@ -1,0 +1,919 @@
+[
+  {
+    "id": 8420095,
+    "name": "Маринад: Тайна письма",
+    "originalName": "",
+    "year": 2025,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8420095.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.5,
+    "category": "films",
+    "genres": [
+      "короткометражка"
+    ]
+  },
+  {
+    "id": 1003587,
+    "name": "Гамильтон",
+    "originalName": "",
+    "year": 2016,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1003587.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.3,
+    "category": "films",
+    "genres": [
+      "биография",
+      "мюзикл"
+    ]
+  },
+  {
+    "id": 1339977,
+    "name": "Уровень тревоги: Полночь",
+    "originalName": "",
+    "year": 2011,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1339977.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.3,
+    "category": "films",
+    "genres": [
+      "боевик",
+      "комедия",
+      "короткометражка"
+    ]
+  },
+  {
+    "id": 962472,
+    "name": "Hot Wheels. За гранью воображения",
+    "originalName": "",
+    "year": 2015,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/962472.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.3,
+    "category": "cartoons",
+    "genres": [
+      "мультфильм",
+      "детский"
+    ]
+  },
+  {
+    "id": 1228543,
+    "name": "14 лет и 3 минуты до победы: Фильм о чемпионстве «Локомотива»",
+    "originalName": "",
+    "year": 2018,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1228543.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.2,
+    "category": "films",
+    "genres": [
+      "спорт",
+      "документальный"
+    ]
+  },
+  {
+    "id": 1111028,
+    "name": "Минифорс. Новые герои",
+    "originalName": "",
+    "year": 2016,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1111028.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.2,
+    "category": "cartoons",
+    "genres": [
+      "фантастика",
+      "приключения",
+      "мультфильм",
+      "детский"
+    ]
+  },
+  {
+    "id": 45319,
+    "name": "Жил-был пёс",
+    "originalName": "",
+    "year": 1982,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/45319.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.2,
+    "category": "cartoons",
+    "genres": [
+      "комедия",
+      "мультфильм",
+      "семейный",
+      "короткометражка"
+    ]
+  },
+  {
+    "id": 952236,
+    "name": "Hot Wheels. Мегатрасса",
+    "originalName": "",
+    "year": 2015,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/952236.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.2,
+    "category": "cartoons",
+    "genres": [
+      "мультфильм",
+      "детский"
+    ]
+  },
+  {
+    "id": 2500772,
+    "name": "Жизнь человека. Последнее интервью",
+    "originalName": "",
+    "year": 2020,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/2500772.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.2,
+    "category": "films",
+    "genres": [
+      "документальный"
+    ]
+  },
+  {
+    "id": 8808796,
+    "name": "Кубок Гагарина. Верить в мечту",
+    "originalName": "",
+    "year": 2025,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8808796.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "films",
+    "genres": [
+      "спорт",
+      "документальный"
+    ]
+  },
+  {
+    "id": 326,
+    "name": "Побег из Шоушенка",
+    "originalName": "",
+    "year": 1994,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/326.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "films",
+    "genres": [
+      "драма"
+    ]
+  },
+  {
+    "id": 1043713,
+    "name": "Он вам не Димон",
+    "originalName": "",
+    "year": 2017,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "films",
+    "genres": [
+      "документальный"
+    ]
+  },
+  {
+    "id": 1101316,
+    "name": "Энчантималс. Дом, милый дом",
+    "originalName": "",
+    "year": 2017,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1101316.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "cartoons",
+    "genres": [
+      "приключения",
+      "фэнтези",
+      "мультфильм",
+      "детский"
+    ]
+  },
+  {
+    "id": 5139058,
+    "name": "На первый взгляд",
+    "originalName": "",
+    "year": 2022,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5139058.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "films",
+    "genres": [
+      "драма"
+    ]
+  },
+  {
+    "id": 1360641,
+    "name": "Пушистый патруль",
+    "originalName": "",
+    "year": 2020,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1360641.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "films",
+    "genres": [
+      "приключения",
+      "семейный"
+    ]
+  },
+  {
+    "id": 435,
+    "name": "Зеленая миля",
+    "originalName": "",
+    "year": 1999,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/435.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "films",
+    "genres": [
+      "драма",
+      "криминал",
+      "фэнтези"
+    ]
+  },
+  {
+    "id": 8477009,
+    "name": "Маринад 2: Тайна карпового озера",
+    "originalName": "",
+    "year": 2025,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/8477009.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9,
+    "category": "films",
+    "genres": [
+      "триллер",
+      "история",
+      "ужасы",
+      "короткометражка"
+    ]
+  },
+  {
+    "id": 1029333,
+    "name": "Земля: Один потрясающий день",
+    "originalName": "",
+    "year": 2017,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1029333.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9,
+    "category": "films",
+    "genres": [
+      "семейный",
+      "документальный"
+    ]
+  },
+  {
+    "id": 734128,
+    "name": "Время не терпит",
+    "originalName": "",
+    "year": 2016,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/734128.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9,
+    "category": "films",
+    "genres": [
+      "драма"
+    ]
+  },
+  {
+    "id": 5332560,
+    "name": "Как я стал ребенком",
+    "originalName": "",
+    "year": 2023,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5332560.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9,
+    "category": "films",
+    "genres": [
+      "документальный"
+    ]
+  },
+  {
+    "id": 5260016,
+    "name": "Попкульт",
+    "originalName": "",
+    "year": 2022,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5260016.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.3,
+    "category": "serials",
+    "genres": [
+      "документальный"
+    ]
+  },
+  {
+    "id": 1072974,
+    "name": "Герои Энвелла",
+    "originalName": "",
+    "year": 2017,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1072974.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.3,
+    "category": "serials",
+    "genres": [
+      "фантастика",
+      "мультфильм",
+      "детский"
+    ]
+  },
+  {
+    "id": 1309325,
+    "name": "Космос",
+    "originalName": "",
+    "year": 2019,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1309325.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.2,
+    "category": "serials",
+    "genres": [
+      "документальный"
+    ]
+  },
+  {
+    "id": 5249436,
+    "name": "Когда жизнь даёт тебе мандарины",
+    "originalName": "",
+    "year": 2025,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5249436.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.2,
+    "category": "serials",
+    "genres": [
+      "драма",
+      "мелодрама"
+    ]
+  },
+  {
+    "id": 77044,
+    "name": "Друзья",
+    "originalName": "",
+    "year": 1994,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/77044.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.2,
+    "category": "serials",
+    "genres": [
+      "мелодрама",
+      "комедия"
+    ]
+  },
+  {
+    "id": 5444474,
+    "name": "Шаранутый космос",
+    "originalName": "",
+    "year": 2022,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5444474.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.2,
+    "category": "serials",
+    "genres": [
+      "драма",
+      "фантастика",
+      "комедия",
+      "мультфильм"
+    ]
+  },
+  {
+    "id": 5304426,
+    "name": "Цвет истории",
+    "originalName": "",
+    "year": 2023,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5304426.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.2,
+    "category": "serials",
+    "genres": [
+      "история",
+      "документальный"
+    ]
+  },
+  {
+    "id": 468815,
+    "name": "Подстрочник",
+    "originalName": "",
+    "year": 2008,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/468815.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "serials",
+    "genres": [
+      "биография",
+      "документальный"
+    ]
+  },
+  {
+    "id": 934118,
+    "name": "Чудотворица",
+    "originalName": "",
+    "year": 2015,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/934118.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "serials",
+    "genres": [
+      "документальный"
+    ]
+  },
+  {
+    "id": 1338006,
+    "name": "Боевой континент",
+    "originalName": "",
+    "year": 2018,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1338006.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "serials",
+    "genres": [
+      "боевик",
+      "фэнтези",
+      "мультфильм"
+    ]
+  },
+  {
+    "id": 5237286,
+    "name": "Трон, отмеченный Богом",
+    "originalName": "",
+    "year": 2022,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5237286.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "serials",
+    "genres": [
+      "боевик",
+      "фэнтези",
+      "мультфильм"
+    ]
+  },
+  {
+    "id": 1354149,
+    "name": "Без названия",
+    "originalName": "",
+    "year": 2013,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp/no-poster.png",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "serials",
+    "genres": [
+      "комедия"
+    ]
+  },
+  {
+    "id": 5500814,
+    "name": "Монстромания",
+    "originalName": "",
+    "year": 2022,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5500814.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "serials",
+    "genres": [
+      "приключения",
+      "фэнтези",
+      "комедия",
+      "мультфильм",
+      "семейный"
+    ]
+  },
+  {
+    "id": 1235081,
+    "name": "Наша планета",
+    "originalName": "",
+    "year": 2019,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1235081.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "serials",
+    "genres": [
+      "документальный"
+    ]
+  },
+  {
+    "id": 1043658,
+    "name": "Шоу Грязного Фрэнка",
+    "originalName": "",
+    "year": 2011,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1043658.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "serials",
+    "genres": [
+      "комедия",
+      "короткометражка"
+    ]
+  },
+  {
+    "id": 4475473,
+    "name": "Ферма Кларксона",
+    "originalName": "",
+    "year": 2021,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4475473.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "serials",
+    "genres": [
+      "комедия",
+      "документальный"
+    ]
+  },
+  {
+    "id": 5430583,
+    "name": "Чик-Чирикино",
+    "originalName": "",
+    "year": 2023,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/5430583.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9.1,
+    "category": "serials",
+    "genres": [
+      "мультфильм",
+      "детский"
+    ]
+  },
+  {
+    "id": 503264,
+    "name": "Великая война",
+    "originalName": "",
+    "year": 2010,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/503264.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9,
+    "category": "serials",
+    "genres": [
+      "военный",
+      "история",
+      "документальный"
+    ]
+  },
+  {
+    "id": 89540,
+    "name": "Семнадцать мгновений весны",
+    "originalName": "",
+    "year": 1973,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/89540.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9,
+    "category": "serials",
+    "genres": [
+      "драма",
+      "приключения",
+      "военный",
+      "история"
+    ]
+  },
+  {
+    "id": 7079974,
+    "name": "Метал Кард Бот",
+    "originalName": "",
+    "year": 2023,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/7079974.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9,
+    "category": "serials",
+    "genres": [
+      "фантастика",
+      "приключения",
+      "мультфильм",
+      "детский"
+    ]
+  },
+  {
+    "id": 1111031,
+    "name": "Лига Watchcar. Возвращение чемпиона",
+    "originalName": "",
+    "year": 2017,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/1111031.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9,
+    "category": "cartoons",
+    "genres": [
+      "фантастика",
+      "приключения",
+      "мультфильм",
+      "детский"
+    ]
+  },
+  {
+    "id": 961694,
+    "name": "LEGO Супергерои Marvel: Мстители. Снова в сборе",
+    "originalName": "",
+    "year": 2015,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/961694.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 9,
+    "category": "cartoons",
+    "genres": [
+      "фантастика",
+      "мультфильм",
+      "короткометражка"
+    ]
+  },
+  {
+    "id": 4911898,
+    "name": "Лиосаксы в кино",
+    "originalName": "",
+    "year": 2020,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4911898.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.9,
+    "category": "cartoons",
+    "genres": [
+      "фантастика",
+      "мультфильм"
+    ]
+  },
+  {
+    "id": 502322,
+    "name": "Всё в жизни бывает",
+    "originalName": "",
+    "year": 2021,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/502322.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.9,
+    "category": "cartoons",
+    "genres": [
+      "мелодрама",
+      "мультфильм",
+      "семейный",
+      "мюзикл"
+    ]
+  },
+  {
+    "id": 2360,
+    "name": "Король Лев",
+    "originalName": "",
+    "year": 1994,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/2360.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "драма",
+      "приключения",
+      "фэнтези",
+      "мультфильм",
+      "семейный",
+      "мюзикл"
+    ]
+  },
+  {
+    "id": 4380870,
+    "name": "Смешарики. Самые смешные серии",
+    "originalName": "",
+    "year": 2021,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4380870.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "комедия",
+      "мультфильм",
+      "детский"
+    ]
+  },
+  {
+    "id": 256566,
+    "name": "Зима в Простоквашино",
+    "originalName": "",
+    "year": 1984,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/256566.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "мультфильм",
+      "короткометражка",
+      "детский"
+    ]
+  },
+  {
+    "id": 45779,
+    "name": "Винни Пух",
+    "originalName": "",
+    "year": 1969,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/45779.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "мультфильм",
+      "короткометражка",
+      "детский"
+    ]
+  },
+  {
+    "id": 4791590,
+    "name": "Смешарики. Новогодние серии",
+    "originalName": "",
+    "year": 2021,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/4791590.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "комедия",
+      "мультфильм",
+      "семейный",
+      "детский"
+    ]
+  },
+  {
+    "id": 256551,
+    "name": "Каникулы в Простоквашино",
+    "originalName": "",
+    "year": 1980,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/256551.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "мультфильм",
+      "короткометражка",
+      "детский"
+    ]
+  },
+  {
+    "id": 45781,
+    "name": "Винни Пух идет в гости",
+    "originalName": "",
+    "year": 1971,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/45781.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "мультфильм",
+      "короткометражка",
+      "детский"
+    ]
+  },
+  {
+    "id": 42866,
+    "name": "Падал прошлогодний снег",
+    "originalName": "",
+    "year": 1983,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/42866.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "драма",
+      "фэнтези",
+      "комедия",
+      "мультфильм",
+      "семейный",
+      "короткометражка"
+    ]
+  },
+  {
+    "id": 42326,
+    "name": "Трое из Простоквашино",
+    "originalName": "",
+    "year": 1978,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/42326.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "мультфильм",
+      "короткометражка",
+      "детский"
+    ]
+  },
+  {
+    "id": 45780,
+    "name": "Винни Пух и день забот",
+    "originalName": "",
+    "year": 1972,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/45780.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "мультфильм",
+      "короткометражка",
+      "детский"
+    ]
+  },
+  {
+    "id": 6402838,
+    "name": "Атака Титанов: Последняя атака",
+    "originalName": "",
+    "year": 2024,
+    "price": 1000,
+    "poster": "https://kinopoiskapiunofficial.tech/images/posters/kp_small/6402838.jpg",
+    "description": "Описание отсутствует",
+    "shortDescription": "",
+    "rating": 8.8,
+    "category": "cartoons",
+    "genres": [
+      "драма",
+      "фантастика",
+      "боевик",
+      "фэнтези",
+      "мультфильм",
+      "аниме"
+    ]
+  }
+]
